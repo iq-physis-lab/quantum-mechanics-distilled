@@ -4,7 +4,7 @@
 
 ### 슈뢰딩거 방정식을 **푸는 것** 과,
 
-$$-\frac{\hbar^2}{2m}\psi'' + V\psi = E\psi \;\;\xrightarrow{\;0<x<L,\;\psi(0)=\psi(L)=0\;}\;\; E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}$$
+$$-\frac{\hbar^2}{2m}\psi'' + V\psi = E\psi \;\;\xrightarrow{\;0 \lt x \lt L,\;\psi(0)=\psi(L)=0\;}\;\; E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}$$
 
 ### **왜 세계가 이산적인지** — 갇힌 파동의 경계조건이 어떻게 불연속 에너지를 **강제하는지** 를 유도하는 것은 **다르다.**
 
@@ -12,7 +12,7 @@ $$-\frac{\hbar^2}{2m}\psi'' + V\psi = E\psi \;\;\xrightarrow{\;0<x<L,\;\psi(0)=\
 
 > *"중첩은 동시에 둘" 이라고 **외우는 것** 과,*
 >
-> $$|\psi\rangle = \alpha|0\rangle + \beta|1\rangle \quad\text{— 측정 *전* 에는 0 도 1 도 아닌 *무규정*}$$
+> $$|\psi\rangle = \alpha|0\rangle + \beta|1\rangle \quad\text{— 측정 전 에는 0 도 1 도 아닌 무규정}$$
 >
 > *중첩이 측정 전 무규정이며, 불확정성이 측정의 한계가 아니라 **상태 자체의 성질** 임을 — $[\hat x,\hat p]=i\hbar$ 에서 $\Delta x\,\Delta p\ge\hbar/2$ 를 — 아는 것은 다르다.*
 >
